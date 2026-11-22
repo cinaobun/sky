@@ -1,14 +1,35 @@
 /* i love colors */
+
+
 :root {
-  --navy:      #3f4b6e;
-  --gold:      #e8c547;
-  --gold-soft: #f6e9b0;
+  
+/* yelow theme */
+  
+  --snavy:      #3f4b6e;
+  --sgold:      #e8c547;
+  --sgold-soft: #f6e9b0;
+  --sgray:      #8b8b8b;
+  --sdark-gray: #383838;
+  --sred:       #b5294a;
+  --sbg:        #fafcff;
+  --sline:      #3f4b6e;
+
+/* blu theme */
+
+  --navy:      #3f4a6e;
+  --gold:      #4c63e4;
+  --gold-soft: #b0def6;
   --gray:      #8b8b8b;
   --dark-gray: #383838;
   --red:       #b5294a;
   --bg:        #fafcff;
   --line:      #3f4b6e;
+  
+/* purpl theme */
+
 }
+
+
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -75,7 +96,7 @@ body {
   letter-spacing: 0.3em;
   font-size: 1.2rem;
   font-weight: 700;
-  color: var(--dark-gray);
+  color: var(--navy);
 }
 
 .credit {
