@@ -1,4 +1,4 @@
-/* i love colors */
+/* i lov colors */
 
 
 :root {
@@ -16,16 +16,25 @@
 
 /* blu theme */
 
-  --navy:      #3f4a6e;
-  --gold:      #4c63e4;
-  --gold-soft: #b0def6;
+  --snavy:      #3f4a6e;
+  --sgold:      #4c63e4;
+  --sgold-soft: #b0def6;
+  --sgray:      #8b8b8b;
+  --sdark-gray: #383838;
+  --sred:       #b5294a;
+  --sbg:        #fafcff;
+  --sline:      #3f4b6e;
+  
+/* kuze theme */
+
+  --navy:      #29201b;
+  --gold:      #e8c547;
+  --gold-soft: #f6e9b0;
   --gray:      #8b8b8b;
   --dark-gray: #383838;
   --red:       #b5294a;
   --bg:        #fafcff;
-  --line:      #3f4b6e;
-  
-/* purpl theme */
+  --line:      #3b1b0e;
 
 }
 
@@ -185,7 +194,7 @@ mark {
 }
 
 .box {
-  border: 1.5px solid var(--line);
+  border: 1.5px solid var(--navy);
   padding: 10px 14px;
   font-size: 0.9rem;
   line-height: 1.6;
